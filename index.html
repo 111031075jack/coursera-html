@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的第一個網頁</title>
+  <style>
+    body {
+      font-family: "Segoe UI", "Microsoft JhengHei", Arial, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #222;
+      background-color: #fafafa;
+    }
+    header, footer {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 6px;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+    main {
+      margin-top: 20px;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      margin: 10px 0;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 語意標記 1：header -->
+  <header>
+    <h1>歡迎來到我的網頁</h1>
+    <p>這是一個練習作業，展示 HTML 的基本結構與語意標記。</p>
+  </header>
+
+  <!-- 語意標記 2：main -->
+  <main>
+
+    <section>
+      <h2>關於這個網站</h2>
+      <p>這是我使用 VSCode 建立的第一個完整網頁，裡面包含清單、圖片與外部連結。</p>
+    </section>
+
+    <section>
+      <h2>我喜歡的三件事</h2>
+      <ul>
+        <li>學習寫程式</li>
+        <li>閱讀科普文章</li>
+        <li>拍照與旅行</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>圖片展示</h2>
+      <img src="https://picsum.photos/id/1015/400/250" alt="山谷與河流的風景照">
+      <img src="https://picsum.photos/id/1025/400/250" alt="一隻趴在地上的狗">
+      <img src="https://picsum.photos/id/1035/400/250" alt="森林中的小徑">
+    </section>
+
+    <section>
+      <h2>延伸閱讀</h2>
+      <p>
+        想更了解 HTML 語意標記，可以參考
+       <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements" target="_blank" rel="noopener noreferrer">
+          MDN HTML 元素參考
+        </a>。
+      </p>
+    </section>
+
+  </main>
+
+  <!-- 語意標記 3：footer -->
+  <footer>
+    <p>&copy; 2026 我的練習網站</p>
+  </footer>
+
+</body>
+</html>
